@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+opencv-python-headless
+easyocr
+ultralytics
+tqdm
+soundfile
+faster-whisper
+moviepy==1.0.3
+pypdf
